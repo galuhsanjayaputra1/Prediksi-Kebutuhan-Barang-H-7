@@ -1,0 +1,4 @@
+Model,Config,Label,Weight,Factor
+Random Forest,2,Extended-scaled,0.8,1.0
+Random Forest,3,Extended-log1p,0.19999999999999996,1.0
+XGBoost,0,Prior-Tweedie,1.0,1.0

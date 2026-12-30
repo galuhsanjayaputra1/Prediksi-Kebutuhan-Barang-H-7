@@ -1,0 +1,23 @@
+{
+  "sha256": "2bf973d5318637ae0cfbe78b363932e6c996ac47dcbbd8eab14798ae82cb6812",
+  "audit": {
+    "raw_rows": 1048575,
+    "missing_date": 11239,
+    "invalid_or_missing_date": 11239,
+    "invalid_or_missing_demand": 0,
+    "duplicate_exact_rows": 122423,
+    "negative_rows": 10469,
+    "zero_rows": 28681,
+    "invalid_rows_removed": 11239,
+    "valid_rows": 1037336
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "xgboost": "3.5.0",
+    "joblib": "1.5.3",
+    "shap": "0.54.1"
+  }
+}

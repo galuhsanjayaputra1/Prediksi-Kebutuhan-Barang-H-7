@@ -1,0 +1,11 @@
+Model,Metric,Target,Actual,Direction,Achieved
+XGBoost,R2,0.7,0.6841517866946559,>=,False
+XGBoost,MAE,5000.0,5084.840209306679,<=,False
+XGBoost,RMSE,33300.0,34167.97703800387,<=,False
+XGBoost,WAPE_pct,65.0,69.42188835027099,<=,False
+XGBoost,Abs_Bias_pct,10.0,4.481038187165245,<=,True
+Random Forest,R2,0.7,0.6924174784690977,>=,False
+Random Forest,MAE,5000.0,5296.875792363763,<=,False
+Random Forest,RMSE,33300.0,33717.9281407068,<=,False
+Random Forest,WAPE_pct,65.0,72.31675032574309,<=,False
+Random Forest,Abs_Bias_pct,10.0,2.6631800588093015,<=,True

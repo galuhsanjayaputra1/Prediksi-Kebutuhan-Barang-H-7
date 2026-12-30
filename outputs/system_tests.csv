@@ -1,0 +1,11 @@
+Test,Status
+Health & model tersedia,PASS
+API menerima file holdout asli,PASS
+Jumlah hasil sama dengan fungsi,PASS
+Prediksi API konsisten,PASS
+Menolak data belum lengkap,PASS
+Menolak skema salah,PASS
+Menolak origin non-Minggu,PASS
+Rumus rekomendasi,PASS
+Menolak stok negatif,PASS
+Frontend dapat dimuat,PASS

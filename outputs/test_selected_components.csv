@@ -1,0 +1,4 @@
+Model,Component,Blend_weight,Evaluation,MAE,RMSE,WAPE_pct,R2,Bias_pct
+XGBoost,Prior-Tweedie,1.0,Single component without blend calibration,5084.840209306679,34167.97703800387,69.42188835027099,0.6841517866946559,-4.481038187165245
+Random Forest,Extended-scaled,0.8,Single component without blend calibration,5683.158739860597,34042.45972498553,77.5905623923754,0.6864680842852454,16.00959493955151
+Random Forest,Extended-log1p,0.19999999999999996,Single component without blend calibration,4728.543003788644,39255.07486340726,64.55746315639469,0.5831003684756073,-50.72247946415955

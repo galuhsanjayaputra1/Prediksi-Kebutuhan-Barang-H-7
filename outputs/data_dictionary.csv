@@ -1,0 +1,6 @@
+Variable,Arti,Peran
+Product_Code,Kode produk anonim,Identifier / grouping
+Warehouse,Kode gudang,Kategorikal / grouping
+Product_Category,Kategori produk,Kategorikal
+Date,Tanggal permintaan,Temporal (origin)
+Order_Demand,Jumlah permintaan tercatat; tanda kurung dapat menunjukkan negatif,Numerik setelah parsing; dasar target H+7
